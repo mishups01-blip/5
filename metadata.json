@@ -1,0 +1,6 @@
+{
+  "name": "In This Town 3D Animator",
+  "description": "Code-driven Three.js vertical 1080x1920 animation studio for color-coded mystery stories with editable scenes, synced word-by-word captions, and frame-by-frame MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
